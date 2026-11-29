@@ -5,7 +5,7 @@ category: "Budidaya Buah"
 author: "Renaldo Sinaga"
 pubDate: 2026-11-28
 readTime: "8 menit baca"
-draft: true
+draft: false
 ---
 
 Alpukat varietas unggul seperti Miki, Pluwang, dan Aligator dari bibit sambung mulai berbuah umur 3–4 tahun dengan harga buah yang terus menguat. Artikel ini membahas tipe bunga A/B yang sering luput, jarak tanam, dan pencegahan busuk akar Phytophthora — penyakit paling mematikan pada alpukat.
