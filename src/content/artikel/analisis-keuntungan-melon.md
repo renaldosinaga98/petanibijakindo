@@ -5,7 +5,7 @@ category: "Manajemen Usaha Tani"
 author: "Renaldo Sinaga"
 pubDate: 2026-11-30
 readTime: "8 menit baca"
-draft: true
+draft: false
 ---
 
 Melon adalah usaha hortikultura bermodal besar dan berisiko tinggi — tetapi juga salah satu yang labanya paling tebal bila mutu buah mencapai grade premium. Artikel ini membedah struktur modal melon per hektare, cara menghitung BEP harga dan volume, dan skenario untung-rugi pada tiga tingkat hasil.
