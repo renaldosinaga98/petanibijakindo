@@ -5,7 +5,7 @@ category: "Budidaya Sayuran"
 author: "Renaldo Sinaga"
 pubDate: 2026-12-02
 readTime: "8 menit baca"
-draft: true
+draft: false
 ---
 
 Bawang putih adalah komoditas impor terbesar yang sebenarnya dapat tumbuh baik di dataran tinggi Indonesia di atas 800 mdpl dengan suhu sejuk 15–25°C. Artikel ini menjelaskan syarat iklim yang tidak bisa ditawar, vernalisasi benih, dan teknik tanam varietas lokal seperti Lumbu Hijau dan Tawangmangu Baru.
