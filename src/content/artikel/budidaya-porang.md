@@ -5,7 +5,7 @@ category: "Perkebunan"
 author: "Renaldo Sinaga"
 pubDate: 2026-12-04
 readTime: "8 menit baca"
-draft: true
+draft: false
 ---
 
 Porang (Amorphophallus muelleri) menghasilkan umbi glukomanan untuk industri pangan dan kesehatan ekspor, dan keunikannya: ia justru menyukai naungan di bawah tegakan hutan, kebun kopi, atau jati. Pelajari siklus dormannya yang khas, sumber benih dari katak (bulbil), dan waktu panen yang tepat.
