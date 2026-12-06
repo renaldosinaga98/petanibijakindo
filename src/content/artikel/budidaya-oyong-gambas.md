@@ -5,7 +5,7 @@ category: "Budidaya Sayuran"
 author: "Renaldo Sinaga"
 pubDate: 2026-12-06
 readTime: "7 menit baca"
-draft: true
+draft: false
 ---
 
 Oyong atau gambas mulai dipanen umur 40–50 hari, berbuah lebat di para-para sederhana, dan harganya stabil sebagai sayur bening sehari-hari. Umurnya yang pendek dan perawatannya yang ringan membuatnya ideal sebagai tanaman rotasi pengisi jeda antar komoditas utama.
