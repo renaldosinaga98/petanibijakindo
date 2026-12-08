@@ -5,7 +5,7 @@ category: "Teknologi Pertanian"
 author: "Renaldo Sinaga"
 pubDate: 2026-12-08
 readTime: "8 menit baca"
-draft: true
+draft: false
 ---
 
 Separuh keberhasilan bertani ditentukan sebelum benih ditanam: memilih komoditas yang sesuai musim. Artikel ini menyusun logika kalender tanam Indonesia — komoditas yang aman di musim hujan, komoditas yang justru terbaik di musim kemarau, dan cara memakai prakiraan BMKG untuk menggeser jadwal tanam Anda.
