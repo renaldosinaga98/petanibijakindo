@@ -5,7 +5,7 @@ category: "Perkebunan"
 author: "Renaldo Sinaga"
 pubDate: 2026-12-10
 readTime: "9 menit baca"
-draft: true
+draft: false
 ---
 
 Vanili adalah salah satu rempah termahal di dunia karena setiap bunganya harus dikawinkan dengan tangan pada pagi hari yang tepat. Artikel ini membahas pohon panjatan dan naungan, stek sulur, penyerbukan manual, dan proses curing yang mengubah polong hijau hambar menjadi vanili wangi bernilai ekspor.
