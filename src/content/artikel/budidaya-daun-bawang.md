@@ -5,7 +5,7 @@ category: "Budidaya Sayuran"
 author: "Renaldo Sinaga"
 pubDate: 2026-12-12
 readTime: "7 menit baca"
-draft: true
+draft: false
 ---
 
 Daun bawang (bawang prei) dipanen umur 55–70 hari, dapat ditanam dari anakan maupun biji, dan permintaannya tidak pernah berhenti dari pasar, warung, sampai industri mi dan bakso. Artikel ini membahas perbedaan tanam dari anakan vs biji, pembumbunan untuk pelepah putih panjang, dan panen selektif yang memperpanjang umur pertanaman.
